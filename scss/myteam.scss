@@ -1,0 +1,326 @@
+body{
+  display: flex;
+  flex-direction: column;
+  font-size: 40px;
+
+  font-family: "Zhi Mang Xing", cursive;
+  font-weight: normal;
+  font-style: normal;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: wheat;
+
+  &:hover{
+    transition:all  0.4s ease;
+  }
+}
+
+header{
+  width: 100%;
+  height: 100px;
+  color: white;
+  background: rgba(0, 0, 0, 0.5);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  backdrop-filter: saturate(180%) blur(20px);
+
+  #centerLogo{
+    width: 100%;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    img{
+      width: 160px;
+      height: 45px;
+    }
+
+  }
+
+  #navContent {
+    height: 45px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+
+    .centerItem{
+      width: 90%;
+      list-style-type: none;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding:0;
+
+      .navItem{
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+
+      }
+
+      li{
+        display: inline;
+        cursor: pointer;
+
+        &:hover{
+          transition:all  0.4s ease;
+          transform: translateY(-1px);
+          color: #fff;
+        }
+
+        a{
+          text-decoration: none;
+        }
+      }
+    }
+  }
+}
+
+section{
+  width: 100%;
+  padding-top: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.titles{
+  width: 100%;
+  padding-top: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: black;
+  text-align: center;
+  z-index: 999;
+  font-size: 40px;
+  letter-spacing: -1px;
+}
+
+.choices{
+  width: 100%;
+  height: 950px;
+  overflow: hidden;
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .creat, .join{
+    font-size: 50px;
+    font-weight: bolder;
+    position: relative;
+    width: 350px;
+    height: 650px;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    box-shadow: 0 15px 15px rgba(0,0,0, .1);
+    transition: .3s;
+    margin: 60px;
+    padding-bottom: 100px;
+    color: wheat;
+
+    &:hover{
+      transform: scale(1.1) translateY(-20px);
+    }
+  }
+
+  .creat{
+    background-image: url('../image/creat.jpeg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+  }
+
+  .join {
+    background-image: url('../image/join.png');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+  }
+}
+
+form{
+  margin-top: 70px;
+  width:500px;
+  padding: 3%;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+
+  background: rgb(0, 0, 0, 0.3);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  color: white;
+
+  &:hover{
+    opacity: 90%;
+    transition: all 0.3s ease-in-out;
+  }
+
+  .title{
+    font-size: 35px;
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+
+}
+
+input{
+  color: #000000;
+  background-color: #fffeee;
+  border-radius: 10px;
+  border-color: #fffeee;
+  border-width: 0;
+  height: 40px;
+  opacity: 70%;
+  margin-bottom:50px;
+
+  &:hover{
+    background-color: #FCFCFC;
+    opacity: 100%;
+    transition: all 0.4s ease;
+  }
+}
+
+.teamList{
+  width: 100%;
+  height: 950px;
+  overflow: hidden;
+  position: relative;
+
+  display: flex;
+  justify-content: left;
+  align-items: center;
+
+
+  .team{
+    font-size: 40px;
+    position: relative;
+    width: 350px;
+    height: 650px;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    box-shadow: 0 15px 15px rgba(0,0,0, .1);
+    transition: .3s;
+    margin: 30px;
+    padding-bottom: 100px;
+
+
+    background-image: url('../image/u9.png');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+
+
+    &:hover{
+      transform: scale(1.1) translateY(-20px);
+    }
+  }
+}
+
+.section2{
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #000000;
+
+  .name{
+    width: 100%;
+    height: 500px;
+    display: flex;
+    align-items: end;
+    font-size: 92px;
+    color: white;
+    padding-left: 30px;
+
+    //渐变色大背景
+    background-image:
+            linear-gradient(to top, rgba(0, 0, 0, 1), rgba(0, 0, 0, 0)), /* 线性渐变，从黑色到透明 */
+            url('../image/venti.jpeg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+  }
+
+  .detail{
+    width: 100%;
+    left: 0;
+    color: white;
+    font-size: 35px;
+    margin-top: 30px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+
+    a:hover{
+      transition: all 0.3s ease;
+      transform: translateY(-2px);
+      color: white;
+    }
+
+  }
+}
+
+.teamCard{
+  font-size: 40px;
+  font-weight: bold;
+  position: relative;
+  width: 350px;
+  height: 650px;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  box-shadow: 0 15px 15px rgba(0,0,0, .1);
+  transition: .3s;
+  margin: 100px;
+  padding-bottom: 100px;
+  padding-left: 10px;
+  color: white;
+
+
+  background-image: url('../image/u9.png');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+
+
+  &:hover{
+    transform: scale(1.1) translateY(-20px);
+  }
+
+  a{
+    font-size: 20px;
+    font-weight: normal;
+  }
+
+  a:hover{
+    transition: all 0.3s ease;
+    transform: translateY(-2px);
+    color: white;
+  }
+
+}
+

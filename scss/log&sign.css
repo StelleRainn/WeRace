@@ -1,0 +1,112 @@
+body {
+  display: flex;
+  flex-direction: column;
+  font-size: 20px;
+  justify-content: center;
+  align-items: center;
+  background-image: url("../image/mb.png");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+form {
+  margin-top: 70px;
+  width: 400px;
+  padding: 3%;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  color: white;
+}
+form:hover {
+  opacity: 90%;
+  transition: all 0.3s ease-in-out;
+}
+form .title {
+  font-size: 35px;
+  width: 100%;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+form a {
+  padding-left: 33%;
+  padding-top: 10%;
+  font-size: 11px;
+  color: #86868b;
+  font-weight: 300;
+  text-decoration: none;
+}
+form a:hover {
+  color: #1d1d1f;
+  transform: translateY(-1px);
+  transition: all 0.4s ease;
+}
+
+#sex {
+  color: #000000;
+  background-color: #fffeee;
+  border-radius: 10px;
+  border-color: #fffeee;
+  border-width: 0;
+  height: 40px;
+  opacity: 70%;
+  margin-bottom: 20px;
+}
+#sex:hover {
+  background-color: #FCFCFC;
+  opacity: 100%;
+  transition: all 0.4s ease;
+}
+
+.textField {
+  color: #000000;
+  background-color: #fffeee;
+  border-radius: 10px;
+  border-color: #fffeee;
+  border-width: 0;
+  height: 40px;
+  opacity: 70%;
+}
+.textField:hover {
+  background-color: #FCFCFC;
+  opacity: 100%;
+  transition: all 0.4s ease;
+}
+
+.btn {
+  margin: 2%;
+  margin-top: 7%;
+  padding-left: 24%;
+  height: 30px;
+  width: 50%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+.btn .btnn {
+  background-color: #01847e;
+  color: #fffeee;
+  width: 100px;
+  height: 50px;
+  padding: 5px;
+  margin: 3%;
+  border-width: 0;
+  font-family: "Ma Shan Zheng", cursive;
+  font-size: 15px;
+  border-radius: 10px;
+}
+.btn .btnn:hover {
+  background-color: #fffeee;
+  color: #01847e;
+  transition: all 0.3s ease-in-out;
+}
+
+/*# sourceMappingURL=log&sign.css.map */
